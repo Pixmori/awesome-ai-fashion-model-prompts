@@ -7,11 +7,11 @@ Updated weekly. Sister collection: [awesome-muse-video-prompts](https://github.c
 ## Categories
 
 - Flat-lay / mannequin to on-model
-- Try-on and outfit showcase
-- Runway and editorial
+- [Try-on and outfit showcase](prompts/try-on-outfit-showcase.md) — putting a real garment onto a generated model (1 prompt)
+- [Runway and editorial](prompts/runway-editorial.md) — model references, catwalk first frames, runway video (3 prompts)
 - Product detail close-ups (collar, buttons, fabric)
 
-_Entries are being collected; the first batch lands with the weekly update._
+4 prompts so far, collected weekly from public posts; each entry credits its author and links the original.
 
 ## Skip the prompting
 
