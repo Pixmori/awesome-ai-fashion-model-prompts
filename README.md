@@ -1,26 +1,51 @@
-# Awesome AI Fashion Model Prompts
+<div align="center">
 
-Prompts for generating **AI fashion model photos and videos** — flat-lay to on-model, try-ons, runway shots, lookbooks. Collected from public posts on X and the community, with full attribution to the original authors.
+# 👗 Awesome AI Fashion Model Prompts
 
-Updated weekly. Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts) for realistic human video prompts.
+**Copy-paste prompts for AI fashion model photos & videos**
 
-## Categories
+*Flat-lay in. On-model out. No studio, no shoot day.*
 
-- Flat-lay / mannequin to on-model
-- [Try-on and outfit showcase](prompts/try-on-outfit-showcase.md) — putting a real garment onto a generated model (1 prompt)
-- [Runway and editorial](prompts/runway-editorial.md) — model references, catwalk first frames, runway video (3 prompts)
-- Product detail close-ups (collar, buttons, fabric)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Prompts](https://img.shields.io/badge/prompts-4-blue)
+![Updated](https://img.shields.io/badge/updated-weekly-orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-4 prompts so far, collected weekly from public posts; each entry credits its author and links the original.
+</div>
 
-## Skip the prompting
+---
+
+## Why this repo
+
+A single flat-lay photo is all you have; what sells the garment is a model wearing it. These are the **complete, copy-paste-ready prompts** creators publicly share for turning garment photos into on-model shots — try-ons, runway walks, editorial lookbooks — each verified against the original post and credited to its author.
+
+**4 prompts so far · updated weekly** · Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts) for realistic human video prompts.
+
+## 📂 Categories
+
+| Category | What's inside | Prompts |
+|---|---|---|
+| 🪞 [Try-on & outfit showcase](prompts/try-on-outfit-showcase.md) | Putting a real garment onto a generated model | 1 |
+| 🚶‍♀️ [Runway & editorial](prompts/runway-editorial.md) | Model references, catwalk first frames, runway video | 3 |
+| 👕 Flat-lay / mannequin to on-model | *Collecting* | — |
+| 🔍 Product detail close-ups | Collar, buttons, fabric — *collecting* | — |
+
+## ✨ Skip the prompting
 
 If you sell apparel and just want the result — upload a flat-lay garment photo, get model photos back, no prompt engineering — that's what [Modelify](https://modelify.fit) does.
 
-## Contributing
+## 🤝 Contributing
 
-Found a great fashion-model prompt shared publicly? Open a PR with the title, author handle, link to the original post, and the full prompt in a code block. Only add prompts shared for reuse, and always credit the author.
+Found a great fashion-model prompt shared publicly? Open a PR with the title, author handle, link to the original post, and the full prompt in a code block. Only add prompts shared for reuse, and always credit the author. Chinese-language prompts are welcome.
 
-## License
+## 📄 License
 
 Curation and documentation are MIT licensed. Individual prompts remain the work of their respective authors, credited in each entry; authors who want a prompt removed can open an issue.
+
+---
+
+<div align="center">
+
+*Collected weekly from public posts · Every prompt verified against its original*
+
+</div>
