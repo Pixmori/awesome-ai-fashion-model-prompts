@@ -30,6 +30,10 @@ A single flat-lay photo is all you have; what sells the garment is a model weari
 | 👕 Flat-lay / mannequin to on-model | *Collecting* | — |
 | 🔍 Product detail close-ups | Collar, buttons, fabric — *collecting* | — |
 
+## 🧵 Original workflow guide
+
+For apparel catalog photography, see the [e-commerce prompt workflow](guides/ecommerce-prompt-workflow.md) for three original templates (front view, lifestyle, and product detail), reference preparation, and a garment-preservation review checklist. These starter templates are not included in the verified public-post prompt count until tested.
+
 ## ✨ Skip the prompting
 
 If you sell apparel and just want the result — upload a flat-lay garment photo, get model photos back, no prompt engineering — that's what [Modelify](https://modelify.fit) does.
