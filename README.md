@@ -7,7 +7,7 @@
 *Flat-lay in. On-model out. No studio, no shoot day.*
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Prompts](https://img.shields.io/badge/prompts-4-blue)
+![Prompts](https://img.shields.io/badge/prompts-7-blue)
 ![Updated](https://img.shields.io/badge/updated-weekly-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -19,14 +19,14 @@
 
 A single flat-lay photo is all you have; what sells the garment is a model wearing it. These are the **complete, copy-paste-ready prompts** creators publicly share for turning garment photos into on-model shots — try-ons, runway walks, editorial lookbooks — each verified against the original post and credited to its author.
 
-**4 prompts so far · updated weekly** · Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts) for realistic human video prompts.
+**7 prompts so far · updated weekly** · Sister collection: [awesome-muse-video-prompts](https://github.com/Pixmori/awesome-muse-video-prompts) for realistic human video prompts.
 
 ## 📂 Categories
 
 | Category | What's inside | Prompts |
 |---|---|---|
 | 🪞 [Try-on & outfit showcase](prompts/try-on-outfit-showcase.md) | Putting a real garment onto a generated model | 1 |
-| 🚶‍♀️ [Runway & editorial](prompts/runway-editorial.md) | Model references, catwalk first frames, runway video | 3 |
+| 🚶‍♀️ [Runway & editorial](prompts/runway-editorial.md) | Model references, catwalk first frames, runway video, editorial portraits | 6 |
 | 👕 Flat-lay / mannequin to on-model | *Collecting* | — |
 | 🔍 Product detail close-ups | Collar, buttons, fabric — *collecting* | — |
 
